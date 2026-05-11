@@ -1,0 +1,215 @@
+LIFE RPG / LIFEOS PROJE DOKÜMANI
+
+PROJE FİKRİ
+============
+
+Gerçek hayatını RPG’ye çeviren sistem.
+
+Gerçek hayatta yaptığın her şey karakterini geliştiriyor.
+
+Örnek:
+- Spor → Strength
+- Kod Yazma → Intelligence
+- Kitap → Wisdom
+- Sosyalleşme → Charisma
+- Meditasyon → Focus
+- Koşu → Endurance
+
+
+OYUN SİSTEMİ
+============
+
+Kullanıcı:
+- Level
+- XP
+- Coin
+- Rank
+- Avatar
+
+
+STAT SİSTEMİ
+============
+
+STR - Strength
+INT - Intelligence
+WIS - Wisdom
+CHA - Charisma
+END - Endurance
+FOC - Focus
+
+
+GÖREV SİSTEMİ
+==============
+
+1. Daily Quest
+Her gün resetlenen görevler.
+Örnek:
+- 2L su iç
+- 30dk spor yap
+- 1 saat kod yaz
+- kitap oku
+
+2. Main Quest
+Uzun vadeli hedefler.
+Örnek:
+- 10kg ver
+- İngilizce öğren
+- ERP projesini bitir
+
+3. Side Quest
+Kısa ve ekstra görevler.
+
+
+XP SİSTEMİ
+===========
+
+Örnek:
+- Spor = +15 STR XP
+- Kod = +20 INT XP
+- Kitap = +10 WIS XP
+
+
+LEVEL SİSTEMİ
+===============
+
+XP_next = 100 * level^1.5
+
+
+STREAK SİSTEMİ
+================
+
+7 gün üst üste görev yapınca:
+- bonus XP
+- özel badge
+- coin ödülü
+
+
+TELEFON BİLDİRİMLERİ
+=====================
+
+Örnek:
+- “Daily görevlerin seni bekliyor ⚔️”
+- “Streak bozulmak üzere 🔥”
+- “+200 XP kazandın”
+- “Yeni achievement açıldı”
+
+
+ACHIEVEMENT SİSTEMİ
+====================
+
+Örnek:
+- İlk görev
+- 30 günlük streak
+- 100 görev tamamla
+- 10 level ol
+
+
+SOSYAL SİSTEM
+==============
+
+İleride eklenebilir:
+- arkadaş ekleme
+- PvP challenge
+- leaderboard
+- guild sistemi
+
+
+TASARIM
+========
+
+Tema önerisi:
+- dark fantasy
+- cyberpunk
+- minimal RPG
+
+
+EKRANLAR
+=========
+
+1. Dashboard
+- level bar
+- günlük görevler
+- karakter statları
+- streak bilgisi
+- kazanılan XP
+
+2. Quest Screen
+- görev listesi
+
+3. Character Screen
+- stat gelişimi
+
+4. Inventory
+- kozmetik itemler
+
+
+GERÇEK KULLANIM
+================
+
+Bu sistem:
+- motivasyon sağlar
+- günlük hedefleri takip eder
+- oyun hissi verir
+- kullanıcıyı aktif tutar
+
+
+TEKNOLOJİLER
+==============
+
+Frontend:
+- HTML/CSS/JS
+veya
+- React
+
+Backend:
+- PHP Laravel
+veya
+- Node.js
+
+Database:
+- MySQL
+
+Bildirim:
+- Firebase Cloud Messaging
+
+Realtime:
+- Socket.IO
+
+
+İLK VERSİYON (MVP)
+===================
+
+V1:
+- register/login
+- görev ekleme
+- görev tamamlama
+- XP sistemi
+- level sistemi
+- responsive dashboard
+
+
+SONRAKİ VERSİYONLAR
+====================
+
+V2:
+- streak sistemi
+- achievement sistemi
+- notification sistemi
+
+V3:
+- arkadaş sistemi
+- leaderboard
+
+V4:
+- AI koç sistemi
+
+
+GENEL AMAÇ
+===========
+
+Bu proje:
+- sürekli geliştirilebilir
+- gerçek hayatta kullanılabilir
+- portfolio projesi olabilir
+- startup seviyesine çıkabilir
+
